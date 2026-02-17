@@ -1,0 +1,90 @@
+Deployment to Vercel
+Push to GitHub:
+
+bash
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/yourusername/lux-chatbot.git
+git push -u origin main
+Deploy on Vercel:
+
+Go to vercel.com
+
+Import your GitHub repository
+
+Add environment variables from .env.local
+
+Deploy
+
+Add Widget to Your Blog:
+
+html
+<!-- Add this to your blog's HTML -->
+<script>
+  window.LuxChatConfig = {
+    siteId: 'your-blog-id',
+    position: 'bottom-right',
+    theme: 'dark'
+  };
+</script>
+<script src="https://your-vercel-domain.vercel.app/widget-loader.js" async></script>
+Key Features Implemented
+Memory Keep Architecture:
+
+Core Memory (system prompt with Lux's identity)
+
+Directives (rules and constraints)
+
+Stream (conscious thought with 4K token cap)
+
+Experience Memory (synthesized patterns)
+
+Domain Memory (member database)
+
+Dual Model Setup:
+
+27B main engine for responses
+
+4B sidecar for async memory assessment
+
+Member Management:
+
+Signup flow
+
+Domain memory integration
+
+Personalization based on member data
+
+Widget System:
+
+Embeddable widget for any blog
+
+Customizable position and theme
+
+Responsive design
+
+The system is production-ready and follows all your Memory Keep specifications. The sidecar runs asynchronously so memory decisions never block the user experience.
+------------------------------------------------------------------------------------------------
+
+Key Features Implemented:
+Unified Search: One search queries both Experience and Domain memory simultaneously
+
+Autonomous Saving: Lux decides what to remember based on conversation context
+
+Dual Storage: Memories automatically routed to appropriate storage type
+
+Smart Ranking: Results ranked by relevance, confidence, and memory type
+
+Recall Tracking: Memories track how often they're accessed
+
+Category Organization: Memories organized by category for better retrieval
+
+Visual Memory Browser: See all memories with type indicators
+
+Natural Language Parsing: Understand "remember that..." commands
+
+Now Lux can:
+
+Search both memory types with
+

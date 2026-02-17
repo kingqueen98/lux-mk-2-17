@@ -1,0 +1,36 @@
+lux-chatbot/
+├── pages/
+│   ├── api/
+│   │   ├── chat/
+│   │   │   ├── route.js           # Main chat endpoint
+│   │   │   └── memory-keep.js     # Memory Keep implementation
+│   │   ├── auth/
+│   │   │   └── [...nextauth].js   # Authentication
+│   │   └── members/
+│   │       └── route.js            # Member management
+├── lib/
+│   ├── db/
+│   │   ├── connection.js           # Database connection
+│   │   └── models/
+│   │       ├── Member.js           # Member model
+│   │       ├── ExperienceMemory.js # Experience memory model
+│   │       └── DomainMemory.js     # Domain memory model
+│   ├── gemma/
+│   │   ├── main-engine.js          # 27B main engine
+│   │   ├── sidecar.js              # 4B sidecar for memory assessment
+│   │   └── prompts.js              # System prompts
+│   └── memory/
+│       ├── stream.js               # Stream management
+│       ├── retrieval.js            # Memory retrieval
+│       └── sifter.js                # Sifter implementation
+├── components/
+│   ├── ChatWidget.jsx              # React chat widget
+│   ├── MemberSignup.jsx            # Member signup form
+│   └── ChatInterface.jsx           # Main chat interface
+├── public/
+│   └── widget-loader.js             # Widget loader script
+├── styles/
+│   └── chat-widget.css
+├── .env.local
+├── next.config.js
+└── package.json
